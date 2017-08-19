@@ -4,7 +4,7 @@
 
 The following algorithms are currently implemented:
 
-* [Fast Non-Dominated Sorting](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Fast-Non-Dominated-Sorting)
+* [Fast Non-Dominated Sorting](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Fast-Non%E2%80%90Dominated-Sorting)
 * [Deductive Sort](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Deductive-Sort)
 * [Corner Sort](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Corner-Sort)
 * [Dominance Tree](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Dominance-Tree)
