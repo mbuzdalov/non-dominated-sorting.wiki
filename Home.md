@@ -2,13 +2,15 @@
 
 ## Algorithms
 
-* Fast Non-Dominated Sorting
-* Deductive Sort
-* Corner Sort
-* Dominance Tree
-* ENS
-* Best Order Sort
-* Jensen-Fortin-Buzdalov divide-and-conquer method
-* Sumit Mishra divide-and-conquer method
+The following algorithms are currently implemented:
+
+* [Fast Non-Dominated Sorting](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Fast-Non-Dominated-Sorting)
+* [Deductive Sort](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Deductive-Sort)
+* [Corner Sort](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Corner-Sort)
+* [Dominance Tree](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Dominance-Tree)
+* [ENS](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-ENS)
+* [Best Order Sort](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Best-Order-Sort)
+* [Jensen-Fortin-Buzdalov divide-and-conquer method](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Jensen%E2%80%90Fortin%E2%80%90Buzdalov-divide%E2%80%90and%E2%80%90conquer)
+* [Sumit Mishra divide-and-conquer method](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Sumit-Mishra's-divide%E2%80%90and%E2%80%90conquer)
 
 ## Benchmarking
