@@ -1,5 +1,3 @@
-# Fast Non-Dominated Sorting
-
 ```
 @article{ nsga-ii,
     author      = {Kalyanmoy Deb and Amrit Pratap and Sameer Agarwal and T. Meyarivan},
