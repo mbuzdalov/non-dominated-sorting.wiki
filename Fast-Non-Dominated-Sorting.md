@@ -1,0 +1,24 @@
+# Fast Non-Dominated Sorting
+
+```
+@article{ nsga-ii,
+    author      = {Kalyanmoy Deb and Amrit Pratap and Sameer Agarwal and T. Meyarivan},
+    title       = {A Fast and Elitist Multi-Objective Genetic Algorithm: {NSGA}-{II}},
+    journal     = {IEEE Transactions on Evolutionary Computation},
+    year        = {2002},
+    volume      = {6},
+    number      = {2},
+    pages       = {182-197},
+    publisher   = {IEEE Press},
+    langid      = {english}
+}
+```
+
+How to get an instance:
+
+* [FastNonDominatedSorting](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/FastNonDominatedSorting.java
+)`.getOriginalVersion()` -- returns a close-to-original implementation with O(MN^2) worst-case running time and O(N^2) memory. Every possible objective comparison is done exactly once.
+* [FastNonDominatedSorting](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/FastNonDominatedSorting.java
+)`.getLinearMemoryImplementation()` -- returns an implementation with O(MN^2) worst-case running time and O(N) memory. Every possible objective comparison is done at most twice. This is either slightly slower or slightly faster than the original implementation, but saves a lot of memory.
