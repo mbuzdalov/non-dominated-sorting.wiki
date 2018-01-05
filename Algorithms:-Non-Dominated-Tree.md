@@ -5,7 +5,9 @@
     journal    = {Evolutionary Computation},
     year       = {2017},
     doi        = {10.1162/EVCO_a_00204},
-    note       = {Early Access}
+    note       = {Early Access},
+    publisher  = {MIT Press},
+    langid     = {english}
 }
 ```
 
