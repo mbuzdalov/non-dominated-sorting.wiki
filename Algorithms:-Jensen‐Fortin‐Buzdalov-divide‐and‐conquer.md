@@ -39,7 +39,7 @@
 
 All implementations of this algorithm, available in this project, currently support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
 
-Speed-ups from using multiple threads are heavily data-dependent. The general rule is as follows: better speed-ups come with greater dimensions and larger number of points. In particular, `M = 2` and `M = 3` are unaffected with multiple threads (they are fast anyway). The maximum possible speed-up, seen in experiments, seems to be around half the number of threads plus something.
+Speed-ups from using multiple threads are heavily data-dependent. The general rule is as follows: better speed-ups come with greater dimensions and larger number of points. In particular, `M = 2` and `M = 3` are unaffected by multiple threads (they are fast anyway). The maximum possible speed-up, seen in experiments, seems to be around half the number of threads plus something.
 
 How to get an instance:
 
