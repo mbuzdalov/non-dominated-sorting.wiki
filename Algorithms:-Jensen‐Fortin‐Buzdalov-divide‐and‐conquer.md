@@ -37,14 +37,21 @@
 
 ```
 
+All implementations of this algorithm, available in this project, currently support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
+
+Speed-ups from using multiple threads are heavily data-dependent. The general rule is as follows: better speed-ups come with greater dimensions and larger number of points. In particular, `M = 2` and `M = 3` are unaffected with multiple threads (they are fast anyway). The maximum possible speed-up, seen in experiments, seems to be around half the number of threads plus something.
+
 How to get an instance:
 
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
-)`.getRedBlackTreeSweepImplementation()` -- returns an implementation of the principles from all three works, which uses red-black trees in sweep-line subroutines. The memory complexity is O(MN), the worst-case running time complexity is O(min(MN^2), N (log N)^(M - 1)).
+)`.getRedBlackTreeSweepImplementation(int threads)` -- returns an implementation of the principles from all three works, which uses red-black trees in sweep-line subroutines. The memory complexity is O(MN), the worst-case running time complexity is O(min(MN^2), N (log N)^(M - 1)).
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
-)`.getFenwickSweepImplementation()` -- same as above, but with Fenwick tree for sweep-lines. This is always slower than the previous one.
+)`.getFenwickSweepImplementation(int threads)` -- same as above, but with Fenwick tree for sweep-lines. This is always slower than the previous one.
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
-)`.getRedBlackTreeSweepHybridImplementation()` -- returns a hybrid implementation, which works as the red-black tree implementation, but switches to linear-memory fast non-dominated sorting on small enough subproblems. This version works much faster than the simple red-black-tree implementation at M>2, and is currently the fastest available algorithm. The memory requirements are O(MN), and no meaningful upper bounds are known other than O(min(MN^2), N (log N)^(M - 1)).
+)`.getRedBlackTreeSweepHybridImplementation(int threads)` -- returns a hybrid implementation, which works as the red-black tree implementation, but switches to linear-memory fast non-dominated sorting on small enough subproblems. This version works much faster than the simple red-black-tree implementation at M>2. The memory requirements are O(MN), and no meaningful upper bounds are known other than O(min(MN^2), N (log N)^(M - 1)).
+* [JensenFortinBuzdalov](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
+)`.getRedBlackTreeSweepHybridENSImplementation(int threads)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS algorithm.
