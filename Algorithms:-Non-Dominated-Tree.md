@@ -1,0 +1,17 @@
+```
+@article{ ens-ndt,
+    author     = {Patrik Gustavsson and Anna Syberfeldt},
+    title      = {A New Algorithm Using the Non-Dominated Tree to Improve Non-Dominated Sorting},
+    journal    = {Evolutionary Computation},
+    year       = {2017},
+    doi        = {10.1162/EVCO_a_00204},
+    note       = {Early Access}
+}
+```
+
+This is a new algorithm, called ENS-NDT, based on k-d trees to significantly improve performance of domination queries.
+
+This algorithm technically belongs to the ENS family, so its instances can be achieved using:
+
+* [https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/ENS.java](ENS)`.getENS_NDT(int threshold)` -- returns an instance of ENS-NDT using the given threshold to stop splitting tree nodes. The optimal threshold is currently an open question, however, it seems that `8` is quite a good value.
+* [https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/ENS.java](ENS)`.getENS_NDT_Arrays()` -- returns an instance of ENS-NDT using the array-based implementation and a threshold size of 2. This implementation is faster than `getENS_NDT(2)`, however, it might be slower on some inputs than, say, `getENS_NDT(8)`. This implementation also is garbage-free (no load for a garbage collector).
