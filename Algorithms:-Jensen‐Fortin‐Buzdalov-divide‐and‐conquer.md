@@ -45,7 +45,7 @@ How to get an instance:
 
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
-)`.getRedBlackTreeSweepImplementation(int threads)` -- returns an implementation of the principles from all three works, which uses red-black trees in sweep-line subroutines. The memory complexity is O(MN), the worst-case running time complexity is O(min(MN^2), N (log N)^(M - 1)).
+)`.getRedBlackTreeSweepImplementation(int threads)` -- returns an implementation of the principles from all three works, which uses red-black trees in sweep-line subroutines. The memory complexity is O(MN), the worst-case running time complexity is O(min(MN^2, N (log N)^(M - 1))).
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
 )`.getFenwickSweepImplementation(int threads)` -- same as above, but with Fenwick tree for sweep-lines. This is always slower than the previous one.
