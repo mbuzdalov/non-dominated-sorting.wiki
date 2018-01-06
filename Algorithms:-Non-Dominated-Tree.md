@@ -13,8 +13,9 @@
 
 This is a new algorithm, called ENS-NDT, based on k-d trees to significantly improve performance of domination queries.
 
-It is typically insanely fast, since the assumptions, which it is built atop, align well
-with the practices of evolutionary computation. However, it can be squared out when most objectives are positively correlated: a test consisting of N points like (x, x, ..., x, -x) makes this algorithm work in Θ(N^2 * M) time.
+When used in evolutionary multiobjective settings, this algorithm is typically insanely fast, since the assumptions, which it is built atop, align well with the practices of evolutionary computation.
+However, it can be squared out when most objectives are positively correlated: a test consisting of N points like (x, x, ..., x, -x) makes this algorithm work in Θ(N^2 * M) time.
+If you look for more predictable performance, check [this family of algorithms](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Jensen%E2%80%90Fortin%E2%80%90Buzdalov-divide%E2%80%90and%E2%80%90conquer).
 
 This algorithm technically belongs to the ENS family, so its instances can be achieved using:
 
