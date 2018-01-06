@@ -13,6 +13,9 @@
 
 This is a new algorithm, called ENS-NDT, based on k-d trees to significantly improve performance of domination queries.
 
+It is typically insanely fast, since the assumptions, which it is built atop, align well
+with the practices of evolutionary computation. However, it can be squared out when most objectives are positively correlated: a test consisting of N points like (x, x, ..., x, -x) makes this algorithm work in Θ(N^2 * M) time.
+
 This algorithm technically belongs to the ENS family, so its instances can be achieved using:
 
 * [ENS](https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/ENS.java)`.getENS_NDT(int threshold)` -- returns an instance of ENS-NDT using the given threshold to stop splitting tree nodes. The optimal threshold is currently an open question, however, it seems that `8` is quite a good value.
