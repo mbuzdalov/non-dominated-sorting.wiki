@@ -37,7 +37,7 @@
 
 ```
 
-All implementations of this algorithm, available in this project, currently support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
+All implementations of this algorithm, available in this project, except for the hybrid with the ENS-NDT, currently support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
 
 Speed-ups from using multiple threads are heavily data-dependent. The general rule is as follows: better speed-ups come with greater dimensions and larger number of points. In particular, `M = 2` and `M = 3` are unaffected by multiple threads (they are fast anyway). The maximum possible speed-up, seen in experiments, seems to be around half the number of threads plus something.
 
@@ -57,4 +57,4 @@ https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/s
 )`.getRedBlackTreeSweepHybridENSImplementation(int threads)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS algorithm.
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
-)`.getRedBlackTreeSweepHybridNDTImplementation(int threshold)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS-NDT algorithm. This implementation does not currently support parallel computation.
+)`.getRedBlackTreeSweepHybridNDTImplementation(int threshold)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS-NDT algorithm. This implementation does not currently support using multiple threads.
