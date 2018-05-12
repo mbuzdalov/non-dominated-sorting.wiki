@@ -55,3 +55,6 @@ https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/s
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
 )`.getRedBlackTreeSweepHybridENSImplementation(int threads)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS algorithm.
+* [JensenFortinBuzdalov](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
+)`.getRedBlackTreeSweepHybridNDTImplementation(int threshold)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS-NDT algorithm. This implementation does not currently support parallel computation.
