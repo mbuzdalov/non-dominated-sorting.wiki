@@ -37,7 +37,7 @@
 
 ```
 
-All implementations of this algorithm, available in this project, except for the hybrid with the ENS-NDT, currently support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
+Many implementations of this algorithm available in this project (except for the hybrid with the ENS-NDT and the implementations based on the van Emde Boas tree) support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
 
 Speed-ups from using multiple threads are heavily data-dependent. The general rule is as follows: better speed-ups come with greater dimensions and larger number of points. In particular, `M = 2` and `M = 3` are unaffected by multiple threads (they are fast anyway). The maximum possible speed-up, seen in experiments, seems to be around half the number of threads plus something.
 
@@ -58,3 +58,9 @@ https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/s
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
 )`.getRedBlackTreeSweepHybridNDTImplementation(int threshold)` -- returns a hybrid implementation, based on the same idea as the one above, but using a customized ENS-NDT algorithm. This implementation does not currently support using multiple threads. The `threshold` parameter corresponds to the ENS-NDT threshold parameter (see [Non-Dominated Tree](https://github.com/mbuzdalov/non-dominated-sorting/wiki/Algorithms:-Non%E2%80%90Dominated-Tree) for explanation), and its optimal value is somewhere between 2 and 8.
+* [JensenFortinBuzdalov](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
+)`.getVanEmdeBoasImplementation` -- returns an implementation which uses a sorted set based on the van Emde Boas tree for solving two-dimensional subproblems. Its runtime worst-case upper bound is O(min(MN^2, N (log N)^(M - 2) log log N)), that is, it is asymptotically faster than all other existing implementations. Currently it does not support multiple threads.
+* [JensenFortinBuzdalov](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
+)`.getVanEmdeBoasHybridENSImplementation` -- returns an implementation which uses the same van Emde Boas tree and a customized ENS algorithm for solving small subproblems. As for the previous one, its runtime worst-case upper bound is O(min(MN^2, N (log N)^(M - 2) log log N)). It is faster than the red-black tree implementation on multiple-front datasets, and not slower on single-front ones. Currently it does not support multiple threads.
