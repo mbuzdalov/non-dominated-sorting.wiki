@@ -13,9 +13,10 @@
 How to get an instance:
 * [SumitMishraDivideConquer](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/SumitMishraDivideConquer.java
-)`.getSumitImplementation2016(boolean useBinarySearch, boolean useGammaHeuristic)` -- returns an original implementation of Sumit Mishra, minimally adapted to the requirements of the framework. The `useBinarySearch` parameter switches BS versions instead of SS. The `useGammaHeuristic` parameter switches on the heuristic which aims at reducing the number of comparisons. The worst-case running time complexity is O(MN^2).
+)`.getSumitImplementation(boolean useBinarySearch, boolean useGammaHeuristic)` -- returns an optimized version of the original implementation of Sumit Mishra. The `useBinarySearch` parameter switches BS versions instead of SS. The `useGammaHeuristic` parameter switches on the heuristic which aims at reducing the number of comparisons. The worst-case running time complexity is O(MN^2).
+* [SumitMishraDivideConquer](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/SumitMishraDivideConquer.java
+)`.getAlternativeImplementation(boolean useBinarySearch)` -- returns an alternative implementation based on lower-level data structures. There is no `useGammaHeuristics` as a superset of this heuristic is implemented here (e.g. we ignore all individuals we merged from the current front, not only the ones from the last tested front). The worst-case complexity is also O(MN^2).
 
 From existing benchmarks, it can be derived that `useBinarySearch = false` and `useGammaHeuristic = true` parameters
-perform best in practice. The gamma heuristic seems to always improve the running time.
-However, the existing implementation degrades in performance, becoming worse than even fast non-dominated sorting,
-for higher numbers of objectives
+perform best in practice for the original implementation. The gamma heuristic seems to always improve the running time. The alternative implementation is always better when the same value of `useBinarySearch`, and it seems to be multiple times faster than the very original implementation of Sumit Mishra.
