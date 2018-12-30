@@ -3,7 +3,8 @@
     author      = {Proteek Chandan Roy and Md. Monirul Islam and Kalyanmoy Deb},
     title       = {Best Order Sort: A New Algorithm to Non-dominated Sorting
                    for Evolutionary Multi-objective Optimization},
-    booktitle   = {Proceedings of the Genetic and Evolutionary Computation Conference Companion},
+    booktitle   = {Proceedings of the Genetic and Evolutionary Computation
+                   Conference Companion},
     year        = {2016},
     pages       = {1113-1120},
     publisher   = {ACM},
