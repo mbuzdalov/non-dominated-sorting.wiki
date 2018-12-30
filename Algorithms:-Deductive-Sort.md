@@ -1,7 +1,8 @@
 ```
 @article{ deductive-and-climbing-sort,
     author      = {Kent McClymont and Ed Keedwell},
-    title       = {Deductive Sort and Climbing Sort: New Methods for Non-Dominated Sorting}
+    title       = {Deductive Sort and Climbing Sort:
+                   New Methods for Non-Dominated Sorting}
     journal     = {Evolutionary Computation},
     year        = {2012},
     volume      = {20},
