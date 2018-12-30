@@ -1,7 +1,8 @@
 ```
 @inproceedings{ dncs-cec2016,
     author      = {Sumit Mishra and Sriparna Saha and Samrat Mondal},
-    title       = {Divide and Conquer Based Non-dominated Sorting for Parallel Environment},
+    title       = {Divide and Conquer Based Non-dominated Sorting
+                   for Parallel Environment},
     booktitle   = {Proceedings of Congress on Evolutionary Computation},
     year        = {2016},
     pages       = {4297-4304},
