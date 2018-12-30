@@ -1,7 +1,8 @@
 ```
 @article{ ens-ndt,
     author     = {Patrik Gustavsson and Anna Syberfeldt},
-    title      = {A New Algorithm Using the Non-Dominated Tree to Improve Non-Dominated Sorting},
+    title      = {A New Algorithm Using the Non-Dominated Tree
+                  to Improve Non-Dominated Sorting},
     journal    = {Evolutionary Computation},
     year       = {2017},
     doi        = {10.1162/EVCO_a_00204},
