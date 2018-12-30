@@ -1,8 +1,10 @@
 ```
 @inproceedings{ filter-sort,
-    author = {Junchen Wang and Changhe Li and Yiya Diao and Sanyou Zeng and Hui Wang},
+    author = {Junchen Wang and Changhe Li and Yiya Diao
+              and Sanyou Zeng and Hui Wang},
     title = {An efficient nondominated sorting algorithm},
-    booktitle = {Proceedings of the Genetic and Evolutionary Computation Conference Companion},
+    booktitle = {Proceedings of the Genetic and Evolutionary Computation
+                 Conference Companion},
     pages = {203-204},
     year = {2018},
     publisher = {ACM},
