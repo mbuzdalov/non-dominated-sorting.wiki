@@ -1,7 +1,9 @@
 ```
 @article{ nsga-ii,
-    author      = {Kalyanmoy Deb and Amrit Pratap and Sameer Agarwal and T. Meyarivan},
-    title       = {A Fast and Elitist Multi-Objective Genetic Algorithm: {NSGA}-{II}},
+    author      = {Kalyanmoy Deb and Amrit Pratap
+                   and Sameer Agarwal and T. Meyarivan},
+    title       = {A Fast and Elitist Multi-Objective Genetic Algorithm:
+                   {NSGA}-{II}},
     journal     = {IEEE Transactions on Evolutionary Computation},
     year        = {2002},
     volume      = {6},
