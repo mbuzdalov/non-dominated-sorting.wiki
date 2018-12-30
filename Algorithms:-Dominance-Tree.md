@@ -1,7 +1,9 @@
 ```
 @article{ dominance-tree,
-    author      = {Hongbing Fang and Qian Wang and Yi-Cheng Tu and Mark F. Horstemeyer},
-    title       = {An Efficient Non-dominated Sorting Method for Evolutionary Algorithms},
+    author      = {Hongbing Fang and Qian Wang
+                   and Yi-Cheng Tu and Mark F. Horstemeyer},
+    title       = {An Efficient Non-dominated Sorting Method
+                   for Evolutionary Algorithms},
     journal     = {Evolutionary Computation},
     year        = {2008},
     volume      = {16},
