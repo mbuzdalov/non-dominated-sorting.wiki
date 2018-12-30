@@ -14,7 +14,8 @@
 
 @inproceedings{ fortin,
     author      = {Fortin, F{\'e}lix-Antoine and Grenier, Simon and Parizeau, Marc},
-    title       = {Generalizing the Improved Run-time Complexity Algorithm for Non-dominated Sorting},
+    title       = {Generalizing the Improved Run-time Complexity Algorithm
+                   for Non-dominated Sorting},
     booktitle   = {Proceedings of Genetic and Evolutionary Computation Conference},
     year        = {2013},
     pages       = {615-622},
@@ -24,8 +25,8 @@
 
 @incollection{ buzdalov,
     author      = {Maxim Buzdalov and Anatoly Shalyto},
-    title       = {A Provably Asymptotically Fast Version of the Generalized Jensen Algorithm
-                   for Non-Dominated Sorting},
+    title       = {A Provably Asymptotically Fast Version of the Generalized
+                   Jensen Algorithm for Non-Dominated Sorting},
     booktitle   = {Parallel Problem Solving from Nature -- {PPSN} {XIII}},
     series      = {Lecture Notes in Computer Science},
     number      = {8672},
