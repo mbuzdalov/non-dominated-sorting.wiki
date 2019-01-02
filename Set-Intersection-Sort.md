@@ -4,7 +4,7 @@
               Antonio Jesús Nebro and Jose Lozano},
     title = {Merge Non-Dominated Sorting Algorithm
              for Many-Objective Optimization},
-    url = {https://www.researchgate.net/publication/327717710_Merge_Non-Dominated_Sorting_Algorithm_for_Many-Objective_Optimization}
+    url = {https://arxiv.org/abs/1809.06106}
 }
 ```
 
