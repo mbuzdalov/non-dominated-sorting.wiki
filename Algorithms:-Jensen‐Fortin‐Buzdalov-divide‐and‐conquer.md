@@ -38,7 +38,8 @@
 
 @incollection{markinaB-ppsn18-nds-hybrid,
     author     = {Margarita Markina and Maxim Buzdalov},
-    title      = {Towards Large-Scale Multiobjective Optimisation with a Hybrid Algorithm for Non-Dominated Sorting},
+    title      = {Towards Large-Scale Multiobjective Optimisation
+                  with a Hybrid Algorithm for Non-Dominated Sorting},
     booktitle  = {Parallel Problem Solving from Nature -- PPSN XV},
     volume     = {1},
     year       = {2018},
@@ -51,9 +52,11 @@
 
 @incollection{buzdalov-veb-nds,
     author     = {Maxim Buzdalov},
-    title      = {Make Evolutionary Multiobjective Algorithms Scale Better with Advanced Data Structures:
+    title      = {Make Evolutionary Multiobjective Algorithms Scale Better 
+                  with Advanced Data Structures:
                   Van Emde Boas Tree for Non-Dominated Sorting},
-    booktitle  = {Proceedings of International Conference on Evolutionary Multi-Criterion Optimization},
+    booktitle  = {Proceedings of International Conference on
+                  Evolutionary Multi-Criterion Optimization},
     series     = {Lecture Notes in Computer Science},
     number     = {11411},
     year       = {2019},
