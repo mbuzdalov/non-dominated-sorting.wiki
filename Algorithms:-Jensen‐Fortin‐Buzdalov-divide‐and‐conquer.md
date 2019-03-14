@@ -36,6 +36,32 @@
     langid      = {english}
 }
 
+@incollection{markinaB-ppsn18-nds-hybrid,
+    author     = {Margarita Markina and Maxim Buzdalov},
+    title      = {Towards Large-Scale Multiobjective Optimisation with a Hybrid Algorithm for Non-Dominated Sorting},
+    booktitle  = {Parallel Problem Solving from Nature -- PPSN XV},
+    volume     = {1},
+    year       = {2018},
+    pages      = {347-358},
+    series     = {Lecture Notes in Computer Science},
+    number     = {11101},
+    doi        = {10.1007/978-3-319-99253-2_28},
+    langid     = {english}
+}
+
+@incollection{buzdalov-veb-nds,
+    author     = {Maxim Buzdalov},
+    title      = {Make Evolutionary Multiobjective Algorithms Scale Better with Advanced Data Structures:
+                  Van Emde Boas Tree for Non-Dominated Sorting},
+    booktitle  = {Proceedings of International Conference on Evolutionary Multi-Criterion Optimization},
+    series     = {Lecture Notes in Computer Science},
+    number     = {11411},
+    year       = {2019},
+    pages      = {66-77},
+    doi        = {10.1007/978-3-030-12598-1_6},
+    langid     = {english}
+}
+
 ```
 
 Many implementations of this algorithm available in this project (except for the hybrid with the ENS-NDT and the implementations based on the van Emde Boas tree) support using multiple threads to improve performance. The argument `int threads` controls precisely this. Any number greater than `1` for this argument creates an instance with a `ForkJoinPool` using this number of threads. A single-threaded version can be created with `threads = 1`. When `threads <= 0`, all available threads are used if necessary.
