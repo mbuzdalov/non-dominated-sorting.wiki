@@ -65,3 +65,6 @@ https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/s
 * [JensenFortinBuzdalov](
 https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
 )`.getVanEmdeBoasHybridENSImplementation` -- returns an implementation which uses the same van Emde Boas tree and a customized ENS algorithm for solving small subproblems. As for the previous one, its runtime worst-case upper bound is O(min(MN^2, N (log N)^(M - 2) log log N)). It is faster than the red-black tree implementation on multiple-front datasets, and not slower on single-front ones. Currently it does not support multiple threads.
+* [JensenFortinBuzdalov](
+https://github.com/mbuzdalov/non-dominated-sorting/blob/master/implementations/src/main/java/ru/ifmo/nds/JensenFortinBuzdalov.java
+)`.getVanEmdeBoasHybridNDTImplementation(int threshold)` -- returns an implementation which uses the van Emde Boas tree and a customized ENS-NDT algorithm for solving small subproblems. Currently it does not support multiple threads.
